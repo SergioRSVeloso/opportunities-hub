@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-11-28T07:46:45Z",
- "summary": "27 added, 221 updated, 28 closed or delisted removed; 1125 open",
- "total": 1125,
+ "lastRefreshed": "2026-11-29T07:47:38Z",
+ "summary": "12 added, 237 updated, 33 closed or delisted removed; 1104 open",
+ "total": 1104,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -20,38 +20,38 @@
   },
   {
    "name": "EURAXESS – international relations",
-   "found": 9,
-   "note": "10 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 10,
+   "note": ""
   },
   {
    "name": "EURAXESS – political science",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 3,
+   "note": "10 listed · 7 already found via another source"
   },
   {
    "name": "EURAXESS – security & conflict",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 3,
+   "note": "10 listed · 7 already found via another source"
   },
   {
    "name": "EURAXESS – Middle East & Islamic studies",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 3,
+   "note": "10 listed · 7 already found via another source"
   },
   {
    "name": "EURAXESS – China & Asia",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 3,
+   "note": "10 listed · 7 already found via another source"
   },
   {
    "name": "EURAXESS – migration",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 3,
+   "note": "10 listed · 7 already found via another source"
   },
   {
    "name": "EURAXESS – MSCA doctoral networks (social sciences)",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 3,
+   "note": "10 listed · 7 already found via another source"
   },
   {
    "name": "UNjobs – human rights",
@@ -80,8 +80,8 @@
   },
   {
    "name": "Opportunities for Africans",
-   "found": 17,
-   "note": "20 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 16,
+   "note": "20 listed · 4 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -125,8 +125,8 @@
   },
   {
    "name": "CSIS events",
-   "found": 6,
-   "note": "9 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 7,
+   "note": ""
   },
   {
    "name": "Wilson Center events",
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "note": "page read, but no items recognised"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -280,18 +280,18 @@
   },
   {
    "name": "EURAXESS – PhD social sciences",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 3,
+   "note": "10 listed · 7 already found via another source"
   }
  ],
  "byRegion": {
-  "Americas": 231,
-  "Europe": 477,
-  "China & East Asia": 77,
-  "Sub-Saharan Africa": 105,
+  "Europe": 480,
+  "China & East Asia": 76,
+  "Sub-Saharan Africa": 103,
+  "Americas": 214,
   "Unassigned": 67,
-  "Online / global": 37,
-  "South & Southeast Asia": 66,
+  "Online / global": 34,
+  "South & Southeast Asia": 65,
   "Russia & Central Asia": 3,
   "Middle East & North Africa": 62
  },
