@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-11-29T07:47:38Z",
- "summary": "12 added, 237 updated, 33 closed or delisted removed; 1104 open",
- "total": 1104,
+ "lastRefreshed": "2026-11-30T08:12:50Z",
+ "summary": "28 added, 188 updated, 39 closed or delisted removed; 1093 open",
+ "total": 1093,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -25,43 +25,43 @@
   },
   {
    "name": "EURAXESS – political science",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 6,
+   "note": "10 listed · 4 already found via another source"
   },
   {
    "name": "EURAXESS – security & conflict",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 6,
+   "note": "10 listed · 4 already found via another source"
   },
   {
    "name": "EURAXESS – Middle East & Islamic studies",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 6,
+   "note": "10 listed · 4 already found via another source"
   },
   {
    "name": "EURAXESS – China & Asia",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 6,
+   "note": "10 listed · 4 already found via another source"
   },
   {
    "name": "EURAXESS – migration",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 6,
+   "note": "10 listed · 4 already found via another source"
   },
   {
    "name": "EURAXESS – MSCA doctoral networks (social sciences)",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 6,
+   "note": "10 listed · 4 already found via another source"
   },
   {
    "name": "UNjobs – human rights",
-   "found": 11,
-   "note": ""
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "UNjobs – internships",
-   "found": 7,
-   "note": "8 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "ReliefWeb – political affairs, peace & governance jobs",
@@ -126,7 +126,7 @@
   {
    "name": "CSIS events",
    "found": 7,
-   "note": ""
+   "note": "11 listed · 4 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -165,8 +165,8 @@
   },
   {
    "name": "Chatham House events",
-   "found": 14,
-   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "IISS events",
@@ -180,8 +180,8 @@
   },
   {
    "name": "EUISS events",
-   "found": 1,
-   "note": "10 listed · 9 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "10 listed · 10 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Egmont Institute events",
@@ -255,8 +255,8 @@
   },
   {
    "name": "ISS Africa events",
-   "found": 3,
-   "note": "7 listed · 4 skipped (closed, no date, or outside the field)"
+   "found": 2,
+   "note": "7 listed · 5 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "SAIIA events (South Africa)",
@@ -270,7 +270,7 @@
   },
   {
    "name": "United Nations University events",
-   "found": 4,
+   "found": 5,
    "note": ""
   },
   {
@@ -280,20 +280,20 @@
   },
   {
    "name": "EURAXESS – PhD social sciences",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 6,
+   "note": "10 listed · 4 already found via another source"
   }
  ],
  "byRegion": {
-  "Europe": 480,
-  "China & East Asia": 76,
-  "Sub-Saharan Africa": 103,
-  "Americas": 214,
+  "Europe": 475,
+  "Sub-Saharan Africa": 104,
+  "Americas": 197,
   "Unassigned": 67,
-  "Online / global": 34,
+  "China & East Asia": 83,
+  "Online / global": 31,
   "South & Southeast Asia": 65,
   "Russia & Central Asia": 3,
-  "Middle East & North Africa": 62
+  "Middle East & North Africa": 68
  },
  "method": "keyword rules"
 }
