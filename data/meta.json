@@ -1,12 +1,12 @@
 {
- "lastRefreshed": "2026-11-30T08:12:50Z",
- "summary": "28 added, 188 updated, 39 closed or delisted removed; 1093 open",
- "total": 1093,
+ "lastRefreshed": "2026-12-01T09:02:31Z",
+ "summary": "63 added, 181 updated, 29 closed or delisted removed; 1127 open",
+ "total": 1127,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
    "found": 0,
-   "note": "HTTP Error 404: Not Found"
+   "note": "HTTP Error 500: Internal Server Error"
   },
   {
    "name": "Times Higher Education jobs – Politics & International Studies",
@@ -20,48 +20,48 @@
   },
   {
    "name": "EURAXESS – international relations",
-   "found": 10,
+   "found": 9,
    "note": ""
   },
   {
    "name": "EURAXESS – political science",
-   "found": 6,
-   "note": "10 listed · 4 already found via another source"
+   "found": 0,
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – security & conflict",
-   "found": 6,
-   "note": "10 listed · 4 already found via another source"
+   "found": 0,
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – Middle East & Islamic studies",
-   "found": 6,
-   "note": "10 listed · 4 already found via another source"
+   "found": 0,
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – China & Asia",
-   "found": 6,
-   "note": "10 listed · 4 already found via another source"
+   "found": 0,
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – migration",
-   "found": 6,
-   "note": "10 listed · 4 already found via another source"
+   "found": 0,
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – MSCA doctoral networks (social sciences)",
-   "found": 6,
-   "note": "10 listed · 4 already found via another source"
+   "found": 0,
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "UNjobs – human rights",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 11,
+   "note": ""
   },
   {
    "name": "UNjobs – internships",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 7,
+   "note": "8 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "ReliefWeb – political affairs, peace & governance jobs",
@@ -70,18 +70,18 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 15,
-   "note": "30 listed · 15 skipped (closed, no date, or outside the field)"
+   "found": 16,
+   "note": "30 listed · 14 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
-   "found": 9,
-   "note": "20 listed · 11 skipped (closed, no date, or outside the field)"
+   "found": 7,
+   "note": "20 listed · 13 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Opportunities for Africans",
-   "found": 16,
-   "note": "20 listed · 4 skipped (closed, no date, or outside the field)"
+   "found": 15,
+   "note": "20 listed · 5 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -110,13 +110,13 @@
   },
   {
    "name": "H-Net H-Announce (CfPs, events, fellowships)",
-   "found": 9,
-   "note": "10 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 4,
+   "note": "10 listed · 6 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Brookings events",
-   "found": 7,
-   "note": "13 listed · 6 skipped (closed, no date, or outside the field)"
+   "found": 8,
+   "note": "13 listed · 5 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Atlantic Council events",
@@ -125,8 +125,8 @@
   },
   {
    "name": "CSIS events",
-   "found": 7,
-   "note": "11 listed · 4 skipped (closed, no date, or outside the field)"
+   "found": 8,
+   "note": "15 listed · 7 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -150,8 +150,8 @@
   },
   {
    "name": "Arab Center Washington DC events",
-   "found": 1,
-   "note": "6 listed · 5 skipped (closed, no date, or outside the field)"
+   "found": 2,
+   "note": "7 listed · 5 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Inter-American Dialogue events",
@@ -165,8 +165,8 @@
   },
   {
    "name": "Chatham House events",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 14,
+   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "IISS events",
@@ -240,12 +240,12 @@
   },
   {
    "name": "Center for China and Globalization (CCG)",
-   "found": 0,
-   "note": "12 listed · 12 skipped (closed, no date, or outside the field)"
+   "found": 1,
+   "note": "12 listed · 11 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Arab Reform Initiative events",
-   "found": 1,
+   "found": 2,
    "note": ""
   },
   {
@@ -255,8 +255,8 @@
   },
   {
    "name": "ISS Africa events",
-   "found": 2,
-   "note": "7 listed · 5 skipped (closed, no date, or outside the field)"
+   "found": 1,
+   "note": "7 listed · 6 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "SAIIA events (South Africa)",
@@ -271,7 +271,7 @@
   {
    "name": "United Nations University events",
    "found": 5,
-   "note": ""
+   "note": "6 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "CODESRIA (African social science calls, institutes, grants)",
@@ -280,20 +280,20 @@
   },
   {
    "name": "EURAXESS – PhD social sciences",
-   "found": 6,
-   "note": "10 listed · 4 already found via another source"
+   "found": 0,
+   "note": "9 listed · 9 already found via another source"
   }
  ],
  "byRegion": {
-  "Europe": 475,
-  "Sub-Saharan Africa": 104,
-  "Americas": 197,
-  "Unassigned": 67,
-  "China & East Asia": 83,
+  "China & East Asia": 92,
+  "Sub-Saharan Africa": 111,
+  "Europe": 492,
+  "Unassigned": 70,
   "Online / global": 31,
-  "South & Southeast Asia": 65,
+  "Americas": 193,
+  "South & Southeast Asia": 66,
   "Russia & Central Asia": 3,
-  "Middle East & North Africa": 68
+  "Middle East & North Africa": 69
  },
  "method": "keyword rules"
 }
