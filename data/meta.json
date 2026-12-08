@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-07T08:13:44Z",
- "summary": "35 added, 221 updated, 30 closed or delisted removed; 1301 open",
- "total": 1301,
+ "lastRefreshed": "2026-12-08T07:54:33Z",
+ "summary": "65 added, 188 updated, 22 closed or delisted removed; 1344 open",
+ "total": 1344,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -70,18 +70,18 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 16,
-   "note": "30 listed · 14 skipped (closed, no date, or outside the field)"
+   "found": 15,
+   "note": "30 listed · 15 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
-   "found": 7,
-   "note": "20 listed · 13 skipped (closed, no date, or outside the field)"
+   "found": 8,
+   "note": "20 listed · 12 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Opportunities for Africans",
-   "found": 16,
-   "note": "20 listed · 4 skipped (closed, no date, or outside the field)"
+   "found": 17,
+   "note": "20 listed · 3 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -110,13 +110,13 @@
   },
   {
    "name": "H-Net H-Announce (CfPs, events, fellowships)",
-   "found": 8,
-   "note": "10 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 7,
+   "note": "10 listed · 3 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Brookings events",
    "found": 7,
-   "note": "13 listed · 6 skipped (closed, no date, or outside the field)"
+   "note": "12 listed · 5 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Atlantic Council events",
@@ -125,8 +125,8 @@
   },
   {
    "name": "CSIS events",
-   "found": 10,
-   "note": "15 listed · 5 skipped (closed, no date, or outside the field)"
+   "found": 9,
+   "note": "15 listed · 6 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -140,8 +140,8 @@
   },
   {
    "name": "Stimson Center events",
-   "found": 8,
-   "note": "10 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 7,
+   "note": "10 listed · 3 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Middle East Institute events",
@@ -175,8 +175,8 @@
   },
   {
    "name": "ECFR events",
-   "found": 1,
-   "note": "11 listed · 10 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "11 listed · 11 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EUISS events",
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "page read, but no items recognised"
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -215,7 +215,7 @@
   },
   {
    "name": "NUS Asia Research Institute events",
-   "found": 6,
+   "found": 7,
    "note": ""
   },
   {
@@ -251,7 +251,7 @@
   {
    "name": "Middle East Council on Global Affairs events (Doha)",
    "found": 0,
-   "note": "page read, but no items recognised"
+   "note": "1 listed · 1 skipped (closed, no date, or outside the field) · read via the site's feed"
   },
   {
    "name": "ISS Africa events",
@@ -260,8 +260,8 @@
   },
   {
    "name": "SAIIA events (South Africa)",
-   "found": 3,
-   "note": "10 listed · 7 skipped (closed, no date, or outside the field)"
+   "found": 2,
+   "note": "10 listed · 8 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "UNIDIR events",
@@ -271,7 +271,7 @@
   {
    "name": "United Nations University events",
    "found": 8,
-   "note": "9 listed · 1 skipped (closed, no date, or outside the field)"
+   "note": ""
   },
   {
    "name": "CODESRIA (African social science calls, institutes, grants)",
@@ -285,15 +285,15 @@
   }
  ],
  "byRegion": {
-  "Europe": 577,
-  "Sub-Saharan Africa": 138,
-  "Americas": 213,
-  "China & East Asia": 110,
-  "Unassigned": 71,
-  "South & Southeast Asia": 79,
+  "Europe": 592,
+  "Americas": 229,
+  "South & Southeast Asia": 83,
   "Russia & Central Asia": 3,
+  "Unassigned": 72,
+  "Sub-Saharan Africa": 138,
+  "China & East Asia": 112,
   "Online / global": 31,
-  "Middle East & North Africa": 79
+  "Middle East & North Africa": 84
  },
  "method": "keyword rules"
 }
