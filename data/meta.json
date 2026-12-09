@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-08T07:54:33Z",
- "summary": "65 added, 188 updated, 22 closed or delisted removed; 1344 open",
- "total": 1344,
+ "lastRefreshed": "2026-12-09T08:31:21Z",
+ "summary": "71 added, 190 updated, 8 closed or delisted removed; 1407 open",
+ "total": 1407,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -70,8 +70,8 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 15,
-   "note": "30 listed · 15 skipped (closed, no date, or outside the field)"
+   "found": 16,
+   "note": "30 listed · 14 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
@@ -110,13 +110,13 @@
   },
   {
    "name": "H-Net H-Announce (CfPs, events, fellowships)",
-   "found": 7,
-   "note": "10 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 8,
+   "note": "10 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Brookings events",
-   "found": 7,
-   "note": "12 listed · 5 skipped (closed, no date, or outside the field)"
+   "found": 8,
+   "note": "11 listed · 3 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Atlantic Council events",
@@ -125,8 +125,8 @@
   },
   {
    "name": "CSIS events",
-   "found": 9,
-   "note": "15 listed · 6 skipped (closed, no date, or outside the field)"
+   "found": 12,
+   "note": "15 listed · 3 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -135,7 +135,7 @@
   },
   {
    "name": "Carnegie Endowment events (Washington, Europe, China, India, Middle East)",
-   "found": 6,
+   "found": 5,
    "note": ""
   },
   {
@@ -151,7 +151,7 @@
   {
    "name": "Arab Center Washington DC events",
    "found": 3,
-   "note": "8 listed · 5 skipped (closed, no date, or outside the field)"
+   "note": "7 listed · 4 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Inter-American Dialogue events",
@@ -176,7 +176,7 @@
   {
    "name": "ECFR events",
    "found": 0,
-   "note": "11 listed · 11 skipped (closed, no date, or outside the field)"
+   "note": "10 listed · 10 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EUISS events",
@@ -195,7 +195,7 @@
   },
   {
    "name": "Geneva Graduate Institute events",
-   "found": 10,
+   "found": 12,
    "note": ""
   },
   {
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "note": "page read, but no items recognised"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -245,13 +245,13 @@
   },
   {
    "name": "Arab Reform Initiative events",
-   "found": 2,
+   "found": 1,
    "note": ""
   },
   {
    "name": "Middle East Council on Global Affairs events (Doha)",
-   "found": 0,
-   "note": "1 listed · 1 skipped (closed, no date, or outside the field) · read via the site's feed"
+   "found": 2,
+   "note": "10 listed · 8 skipped (closed, no date, or outside the field) · read via the site's feed"
   },
   {
    "name": "ISS Africa events",
@@ -285,15 +285,15 @@
   }
  ],
  "byRegion": {
-  "Europe": 592,
-  "Americas": 229,
-  "South & Southeast Asia": 83,
+  "Europe": 613,
+  "South & Southeast Asia": 96,
   "Russia & Central Asia": 3,
-  "Unassigned": 72,
-  "Sub-Saharan Africa": 138,
-  "China & East Asia": 112,
-  "Online / global": 31,
-  "Middle East & North Africa": 84
+  "Unassigned": 73,
+  "Sub-Saharan Africa": 140,
+  "Americas": 248,
+  "China & East Asia": 115,
+  "Online / global": 33,
+  "Middle East & North Africa": 86
  },
  "method": "keyword rules"
 }
