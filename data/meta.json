@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-09T08:31:21Z",
- "summary": "71 added, 190 updated, 8 closed or delisted removed; 1407 open",
- "total": 1407,
+ "lastRefreshed": "2026-12-10T08:44:32Z",
+ "summary": "62 added, 203 updated, 13 closed or delisted removed; 1456 open",
+ "total": 1456,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -70,8 +70,8 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 16,
-   "note": "30 listed · 14 skipped (closed, no date, or outside the field)"
+   "found": 21,
+   "note": "30 listed · 9 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
@@ -80,8 +80,8 @@
   },
   {
    "name": "Opportunities for Africans",
-   "found": 17,
-   "note": "20 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 16,
+   "note": "20 listed · 4 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -110,13 +110,13 @@
   },
   {
    "name": "H-Net H-Announce (CfPs, events, fellowships)",
-   "found": 8,
-   "note": "10 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 9,
+   "note": "10 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Brookings events",
    "found": 8,
-   "note": "11 listed · 3 skipped (closed, no date, or outside the field)"
+   "note": "10 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Atlantic Council events",
@@ -125,8 +125,8 @@
   },
   {
    "name": "CSIS events",
-   "found": 12,
-   "note": "15 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 14,
+   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -260,8 +260,8 @@
   },
   {
    "name": "SAIIA events (South Africa)",
-   "found": 2,
-   "note": "10 listed · 8 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "The read operation timed out"
   },
   {
    "name": "UNIDIR events",
@@ -270,7 +270,7 @@
   },
   {
    "name": "United Nations University events",
-   "found": 8,
+   "found": 7,
    "note": ""
   },
   {
@@ -285,15 +285,15 @@
   }
  ],
  "byRegion": {
-  "Europe": 613,
-  "South & Southeast Asia": 96,
-  "Russia & Central Asia": 3,
-  "Unassigned": 73,
-  "Sub-Saharan Africa": 140,
-  "Americas": 248,
-  "China & East Asia": 115,
-  "Online / global": 33,
-  "Middle East & North Africa": 86
+  "Europe": 634,
+  "Unassigned": 79,
+  "Sub-Saharan Africa": 141,
+  "South & Southeast Asia": 94,
+  "Americas": 264,
+  "China & East Asia": 121,
+  "Online / global": 34,
+  "Middle East & North Africa": 86,
+  "Russia & Central Asia": 3
  },
  "method": "keyword rules"
 }
