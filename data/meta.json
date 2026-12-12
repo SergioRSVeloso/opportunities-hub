@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-11T23:50:52Z",
- "summary": "86 added, 175 updated, 19 closed or delisted removed; 1523 open",
- "total": 1523,
+ "lastRefreshed": "2026-12-12T22:36:53Z",
+ "summary": "22 added, 241 updated, 54 closed or delisted removed; 1491 open",
+ "total": 1491,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -70,8 +70,8 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 20,
-   "note": "30 listed · 10 skipped (closed, no date, or outside the field)"
+   "found": 23,
+   "note": "30 listed · 7 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
@@ -125,8 +125,8 @@
   },
   {
    "name": "CSIS events",
-   "found": 14,
-   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 13,
+   "note": "15 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -176,7 +176,7 @@
   {
    "name": "ECFR events",
    "found": 0,
-   "note": "11 listed · 11 skipped (closed, no date, or outside the field)"
+   "note": "page read, but no items recognised"
   },
   {
    "name": "EUISS events",
@@ -285,14 +285,14 @@
   }
  ],
  "byRegion": {
-  "Unassigned": 81,
-  "Europe": 654,
-  "Sub-Saharan Africa": 154,
+  "Europe": 655,
   "South & Southeast Asia": 103,
-  "Americas": 284,
-  "China & East Asia": 123,
-  "Online / global": 34,
-  "Middle East & North Africa": 87,
+  "Unassigned": 77,
+  "Sub-Saharan Africa": 150,
+  "Americas": 269,
+  "China & East Asia": 122,
+  "Online / global": 27,
+  "Middle East & North Africa": 85,
   "Russia & Central Asia": 3
  },
  "method": "keyword rules"
