@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-18T13:12:28Z",
- "summary": "50 added, 181 updated, 28 closed or delisted removed; 1558 open",
- "total": 1558,
+ "lastRefreshed": "2026-12-19T12:39:15Z",
+ "summary": "33 added, 175 updated, 45 closed or delisted removed; 1546 open",
+ "total": 1546,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -110,13 +110,13 @@
   },
   {
    "name": "H-Net H-Announce (CfPs, events, fellowships)",
-   "found": 8,
-   "note": "10 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 4,
+   "note": "10 listed · 6 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Brookings events",
-   "found": 6,
-   "note": "8 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 5,
+   "note": "8 listed · 3 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Atlantic Council events",
@@ -125,8 +125,8 @@
   },
   {
    "name": "CSIS events",
-   "found": 11,
-   "note": "14 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 10,
+   "note": "13 listed · 3 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -140,8 +140,8 @@
   },
   {
    "name": "Stimson Center events",
-   "found": 7,
-   "note": "10 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 8,
+   "note": "10 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Middle East Institute events",
@@ -160,13 +160,13 @@
   },
   {
    "name": "CIGI events (Canada)",
-   "found": 3,
-   "note": ""
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Chatham House events",
-   "found": 14,
-   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "IISS events",
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "page read, but no items recognised"
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -240,8 +240,8 @@
   },
   {
    "name": "Center for China and Globalization (CCG)",
-   "found": 2,
-   "note": "12 listed · 10 skipped (closed, no date, or outside the field)"
+   "found": 1,
+   "note": "12 listed · 11 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Arab Reform Initiative events",
@@ -285,13 +285,13 @@
   }
  ],
  "byRegion": {
-  "Americas": 267,
-  "South & Southeast Asia": 118,
-  "Europe": 704,
-  "Sub-Saharan Africa": 144,
-  "Online / global": 21,
-  "Unassigned": 89,
-  "Middle East & North Africa": 89,
+  "Americas": 269,
+  "South & Southeast Asia": 116,
+  "Sub-Saharan Africa": 141,
+  "Europe": 697,
+  "Online / global": 19,
+  "Unassigned": 91,
+  "Middle East & North Africa": 87,
   "Russia & Central Asia": 3,
   "China & East Asia": 123
  },
