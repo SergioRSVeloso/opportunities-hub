@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-19T12:39:15Z",
- "summary": "33 added, 175 updated, 45 closed or delisted removed; 1546 open",
- "total": 1546,
+ "lastRefreshed": "2026-12-20T12:45:07Z",
+ "summary": "19 added, 185 updated, 23 closed or delisted removed; 1542 open",
+ "total": 1542,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -55,7 +55,7 @@
   },
   {
    "name": "UNjobs – human rights",
-   "found": 11,
+   "found": 5,
    "note": ""
   },
   {
@@ -110,13 +110,13 @@
   },
   {
    "name": "H-Net H-Announce (CfPs, events, fellowships)",
-   "found": 4,
-   "note": "10 listed · 6 skipped (closed, no date, or outside the field)"
+   "found": 9,
+   "note": "10 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Brookings events",
-   "found": 5,
-   "note": "8 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 4,
+   "note": "8 listed · 4 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Atlantic Council events",
@@ -150,8 +150,8 @@
   },
   {
    "name": "Arab Center Washington DC events",
-   "found": 1,
-   "note": "6 listed · 5 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "6 listed · 6 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Inter-American Dialogue events",
@@ -270,8 +270,8 @@
   },
   {
    "name": "United Nations University events",
-   "found": 3,
-   "note": ""
+   "found": 2,
+   "note": "3 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "CODESRIA (African social science calls, institutes, grants)",
@@ -285,12 +285,12 @@
   }
  ],
  "byRegion": {
-  "Americas": 269,
-  "South & Southeast Asia": 116,
-  "Sub-Saharan Africa": 141,
-  "Europe": 697,
-  "Online / global": 19,
-  "Unassigned": 91,
+  "Americas": 264,
+  "South & Southeast Asia": 115,
+  "Sub-Saharan Africa": 140,
+  "Europe": 704,
+  "Online / global": 16,
+  "Unassigned": 90,
   "Middle East & North Africa": 87,
   "Russia & Central Asia": 3,
   "China & East Asia": 123
