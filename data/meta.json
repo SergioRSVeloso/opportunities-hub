@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-20T12:45:07Z",
- "summary": "19 added, 185 updated, 23 closed or delisted removed; 1542 open",
- "total": 1542,
+ "lastRefreshed": "2026-12-21T15:58:00Z",
+ "summary": "42 added, 169 updated, 43 closed or delisted removed; 1541 open",
+ "total": 1541,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -70,13 +70,13 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 20,
-   "note": "30 listed · 10 skipped (closed, no date, or outside the field)"
+   "found": 17,
+   "note": "30 listed · 13 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
-   "found": 8,
-   "note": "20 listed · 12 skipped (closed, no date, or outside the field)"
+   "found": 7,
+   "note": "20 listed · 13 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Opportunities for Africans",
@@ -125,8 +125,8 @@
   },
   {
    "name": "CSIS events",
-   "found": 10,
-   "note": "13 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 9,
+   "note": "11 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -160,13 +160,13 @@
   },
   {
    "name": "CIGI events (Canada)",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 1,
+   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Chatham House events",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 14,
+   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "IISS events",
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "note": "page read, but no items recognised"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -265,13 +265,13 @@
   },
   {
    "name": "UNIDIR events",
-   "found": 7,
-   "note": "10 listed · 3 skipped (closed, no date, or outside the field)"
+   "found": 5,
+   "note": "10 listed · 5 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "United Nations University events",
-   "found": 2,
-   "note": "3 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 1,
+   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "CODESRIA (African social science calls, institutes, grants)",
@@ -285,15 +285,15 @@
   }
  ],
  "byRegion": {
-  "Americas": 264,
-  "South & Southeast Asia": 115,
-  "Sub-Saharan Africa": 140,
-  "Europe": 704,
+  "Americas": 253,
+  "South & Southeast Asia": 110,
+  "Sub-Saharan Africa": 135,
   "Online / global": 16,
-  "Unassigned": 90,
-  "Middle East & North Africa": 87,
+  "Europe": 722,
+  "Unassigned": 89,
+  "Middle East & North Africa": 88,
   "Russia & Central Asia": 3,
-  "China & East Asia": 123
+  "China & East Asia": 125
  },
  "method": "keyword rules"
 }
