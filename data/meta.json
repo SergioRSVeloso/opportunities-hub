@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-21T15:58:00Z",
- "summary": "42 added, 169 updated, 43 closed or delisted removed; 1541 open",
- "total": 1541,
+ "lastRefreshed": "2026-12-22T14:29:08Z",
+ "summary": "51 added, 142 updated, 25 closed or delisted removed; 1567 open",
+ "total": 1567,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -60,7 +60,7 @@
   },
   {
    "name": "UNjobs – internships",
-   "found": 3,
+   "found": 2,
    "note": ""
   },
   {
@@ -70,8 +70,8 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 17,
-   "note": "30 listed · 13 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "The read operation timed out"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
@@ -115,8 +115,8 @@
   },
   {
    "name": "Brookings events",
-   "found": 4,
-   "note": "8 listed · 4 skipped (closed, no date, or outside the field)"
+   "found": 3,
+   "note": "9 listed · 6 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Atlantic Council events",
@@ -126,7 +126,7 @@
   {
    "name": "CSIS events",
    "found": 9,
-   "note": "11 listed · 2 skipped (closed, no date, or outside the field)"
+   "note": "13 listed · 4 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -140,8 +140,8 @@
   },
   {
    "name": "Stimson Center events",
-   "found": 8,
-   "note": "10 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 9,
+   "note": "10 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Middle East Institute events",
@@ -195,7 +195,7 @@
   },
   {
    "name": "Geneva Graduate Institute events",
-   "found": 6,
+   "found": 5,
    "note": ""
   },
   {
@@ -270,8 +270,8 @@
   },
   {
    "name": "United Nations University events",
-   "found": 1,
-   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 2,
+   "note": "4 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "CODESRIA (African social science calls, institutes, grants)",
@@ -285,15 +285,15 @@
   }
  ],
  "byRegion": {
-  "Americas": 253,
-  "South & Southeast Asia": 110,
-  "Sub-Saharan Africa": 135,
-  "Online / global": 16,
-  "Europe": 722,
-  "Unassigned": 89,
+  "Americas": 262,
+  "South & Southeast Asia": 112,
+  "Sub-Saharan Africa": 137,
+  "Europe": 737,
   "Middle East & North Africa": 88,
   "Russia & Central Asia": 3,
-  "China & East Asia": 125
+  "China & East Asia": 125,
+  "Unassigned": 88,
+  "Online / global": 15
  },
  "method": "keyword rules"
 }
