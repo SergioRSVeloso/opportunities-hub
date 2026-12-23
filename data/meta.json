@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-22T14:29:08Z",
- "summary": "51 added, 142 updated, 25 closed or delisted removed; 1567 open",
- "total": 1567,
+ "lastRefreshed": "2026-12-23T14:12:51Z",
+ "summary": "58 added, 114 updated, 10 closed or delisted removed; 1615 open",
+ "total": 1615,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -20,48 +20,48 @@
   },
   {
    "name": "EURAXESS – international relations",
-   "found": 10,
+   "found": 9,
    "note": ""
   },
   {
    "name": "EURAXESS – political science",
    "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – security & conflict",
    "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – Middle East & Islamic studies",
    "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – China & Asia",
    "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – migration",
    "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "EURAXESS – MSCA doctoral networks (social sciences)",
    "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "note": "9 listed · 9 already found via another source"
   },
   {
    "name": "UNjobs – human rights",
-   "found": 5,
-   "note": ""
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "UNjobs – internships",
-   "found": 2,
-   "note": ""
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "ReliefWeb – political affairs, peace & governance jobs",
@@ -80,8 +80,8 @@
   },
   {
    "name": "Opportunities for Africans",
-   "found": 14,
-   "note": "20 listed · 6 skipped (closed, no date, or outside the field)"
+   "found": 13,
+   "note": "20 listed · 7 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -115,8 +115,8 @@
   },
   {
    "name": "Brookings events",
-   "found": 3,
-   "note": "9 listed · 6 skipped (closed, no date, or outside the field)"
+   "found": 4,
+   "note": "10 listed · 6 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Atlantic Council events",
@@ -140,8 +140,8 @@
   },
   {
    "name": "Stimson Center events",
-   "found": 9,
-   "note": "10 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 10,
+   "note": ""
   },
   {
    "name": "Middle East Institute events",
@@ -160,13 +160,13 @@
   },
   {
    "name": "CIGI events (Canada)",
-   "found": 1,
-   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Chatham House events",
-   "found": 14,
-   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "IISS events",
@@ -176,7 +176,7 @@
   {
    "name": "ECFR events",
    "found": 0,
-   "note": "10 listed · 10 skipped (closed, no date, or outside the field)"
+   "note": "page read, but no items recognised"
   },
   {
    "name": "EUISS events",
@@ -195,7 +195,7 @@
   },
   {
    "name": "Geneva Graduate Institute events",
-   "found": 5,
+   "found": 7,
    "note": ""
   },
   {
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "page read, but no items recognised"
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -265,8 +265,8 @@
   },
   {
    "name": "UNIDIR events",
-   "found": 5,
-   "note": "10 listed · 5 skipped (closed, no date, or outside the field)"
+   "found": 4,
+   "note": "10 listed · 6 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "United Nations University events",
@@ -281,18 +281,18 @@
   {
    "name": "EURAXESS – PhD social sciences",
    "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "note": "9 listed · 9 already found via another source"
   }
  ],
  "byRegion": {
-  "Americas": 262,
-  "South & Southeast Asia": 112,
-  "Sub-Saharan Africa": 137,
-  "Europe": 737,
-  "Middle East & North Africa": 88,
+  "Americas": 282,
+  "South & Southeast Asia": 119,
+  "Sub-Saharan Africa": 138,
+  "Europe": 751,
+  "Middle East & North Africa": 94,
   "Russia & Central Asia": 3,
-  "China & East Asia": 125,
-  "Unassigned": 88,
+  "China & East Asia": 124,
+  "Unassigned": 89,
   "Online / global": 15
  },
  "method": "keyword rules"
