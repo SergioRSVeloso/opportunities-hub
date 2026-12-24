@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-23T14:12:51Z",
- "summary": "58 added, 114 updated, 10 closed or delisted removed; 1615 open",
- "total": 1615,
+ "lastRefreshed": "2026-12-24T14:14:42Z",
+ "summary": "32 added, 177 updated, 30 closed or delisted removed; 1617 open",
+ "total": 1617,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -20,48 +20,48 @@
   },
   {
    "name": "EURAXESS – international relations",
-   "found": 9,
+   "found": 10,
    "note": ""
   },
   {
    "name": "EURAXESS – political science",
    "found": 0,
-   "note": "9 listed · 9 already found via another source"
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – security & conflict",
    "found": 0,
-   "note": "9 listed · 9 already found via another source"
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – Middle East & Islamic studies",
    "found": 0,
-   "note": "9 listed · 9 already found via another source"
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – China & Asia",
    "found": 0,
-   "note": "9 listed · 9 already found via another source"
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – migration",
    "found": 0,
-   "note": "9 listed · 9 already found via another source"
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – MSCA doctoral networks (social sciences)",
    "found": 0,
-   "note": "9 listed · 9 already found via another source"
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "UNjobs – human rights",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 5,
+   "note": ""
   },
   {
    "name": "UNjobs – internships",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 2,
+   "note": ""
   },
   {
    "name": "ReliefWeb – political affairs, peace & governance jobs",
@@ -70,8 +70,8 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 0,
-   "note": "The read operation timed out"
+   "found": 14,
+   "note": "30 listed · 16 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
@@ -160,13 +160,13 @@
   },
   {
    "name": "CIGI events (Canada)",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 1,
+   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Chatham House events",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 14,
+   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "IISS events",
@@ -176,7 +176,7 @@
   {
    "name": "ECFR events",
    "found": 0,
-   "note": "page read, but no items recognised"
+   "note": "10 listed · 10 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EUISS events",
@@ -281,18 +281,18 @@
   {
    "name": "EURAXESS – PhD social sciences",
    "found": 0,
-   "note": "9 listed · 9 already found via another source"
+   "note": "10 listed · 10 already found via another source"
   }
  ],
  "byRegion": {
-  "Americas": 282,
-  "South & Southeast Asia": 119,
-  "Sub-Saharan Africa": 138,
+  "Americas": 277,
+  "South & Southeast Asia": 118,
+  "Sub-Saharan Africa": 142,
   "Europe": 751,
-  "Middle East & North Africa": 94,
+  "Middle East & North Africa": 95,
   "Russia & Central Asia": 3,
   "China & East Asia": 124,
-  "Unassigned": 89,
+  "Unassigned": 92,
   "Online / global": 15
  },
  "method": "keyword rules"
