@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-26T13:36:54Z",
- "summary": "10 added, 182 updated, 33 closed or delisted removed; 1581 open",
- "total": 1581,
+ "lastRefreshed": "2026-12-27T13:50:34Z",
+ "summary": "12 added, 196 updated, 27 closed or delisted removed; 1566 open",
+ "total": 1566,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -25,33 +25,33 @@
   },
   {
    "name": "EURAXESS – political science",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 2,
+   "note": "10 listed · 8 already found via another source"
   },
   {
    "name": "EURAXESS – security & conflict",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 2,
+   "note": "10 listed · 8 already found via another source"
   },
   {
    "name": "EURAXESS – Middle East & Islamic studies",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 2,
+   "note": "10 listed · 8 already found via another source"
   },
   {
    "name": "EURAXESS – China & Asia",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 2,
+   "note": "10 listed · 8 already found via another source"
   },
   {
    "name": "EURAXESS – migration",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 2,
+   "note": "10 listed · 8 already found via another source"
   },
   {
    "name": "EURAXESS – MSCA doctoral networks (social sciences)",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 2,
+   "note": "10 listed · 8 already found via another source"
   },
   {
    "name": "UNjobs – human rights",
@@ -80,8 +80,8 @@
   },
   {
    "name": "Opportunities for Africans",
-   "found": 13,
-   "note": "20 listed · 7 skipped (closed, no date, or outside the field)"
+   "found": 14,
+   "note": "20 listed · 6 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -110,8 +110,8 @@
   },
   {
    "name": "H-Net H-Announce (CfPs, events, fellowships)",
-   "found": 9,
-   "note": "10 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 10,
+   "note": ""
   },
   {
    "name": "Brookings events",
@@ -125,8 +125,8 @@
   },
   {
    "name": "CSIS events",
-   "found": 6,
-   "note": "13 listed · 7 skipped (closed, no date, or outside the field)"
+   "found": 5,
+   "note": "13 listed · 8 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Wilson Center events",
@@ -160,13 +160,13 @@
   },
   {
    "name": "CIGI events (Canada)",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 1,
+   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Chatham House events",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 14,
+   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "IISS events",
@@ -176,7 +176,7 @@
   {
    "name": "ECFR events",
    "found": 0,
-   "note": "10 listed · 10 skipped (closed, no date, or outside the field)"
+   "note": "page read, but no items recognised"
   },
   {
    "name": "EUISS events",
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "note": "page read, but no items recognised"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -280,19 +280,19 @@
   },
   {
    "name": "EURAXESS – PhD social sciences",
-   "found": 3,
-   "note": "10 listed · 7 already found via another source"
+   "found": 2,
+   "note": "10 listed · 8 already found via another source"
   }
  ],
  "byRegion": {
-  "Americas": 267,
+  "Americas": 254,
   "South & Southeast Asia": 115,
   "Sub-Saharan Africa": 139,
-  "Europe": 733,
-  "Middle East & North Africa": 94,
-  "Unassigned": 91,
-  "Online / global": 18,
-  "China & East Asia": 122,
+  "Europe": 734,
+  "Middle East & North Africa": 92,
+  "Unassigned": 90,
+  "Online / global": 17,
+  "China & East Asia": 123,
   "Russia & Central Asia": 2
  },
  "method": "keyword rules"
