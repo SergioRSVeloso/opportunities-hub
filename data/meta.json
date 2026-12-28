@@ -1,6 +1,6 @@
 {
- "lastRefreshed": "2026-12-27T13:50:34Z",
- "summary": "12 added, 196 updated, 27 closed or delisted removed; 1566 open",
+ "lastRefreshed": "2026-12-28T17:07:27Z",
+ "summary": "36 added, 172 updated, 36 closed or delisted removed; 1566 open",
  "total": 1566,
  "sources": [
   {
@@ -25,33 +25,33 @@
   },
   {
    "name": "EURAXESS – political science",
-   "found": 2,
-   "note": "10 listed · 8 already found via another source"
+   "found": 0,
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – security & conflict",
-   "found": 2,
-   "note": "10 listed · 8 already found via another source"
+   "found": 0,
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – Middle East & Islamic studies",
-   "found": 2,
-   "note": "10 listed · 8 already found via another source"
+   "found": 0,
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – China & Asia",
-   "found": 2,
-   "note": "10 listed · 8 already found via another source"
+   "found": 0,
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – migration",
-   "found": 2,
-   "note": "10 listed · 8 already found via another source"
+   "found": 0,
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "EURAXESS – MSCA doctoral networks (social sciences)",
-   "found": 2,
-   "note": "10 listed · 8 already found via another source"
+   "found": 0,
+   "note": "10 listed · 10 already found via another source"
   },
   {
    "name": "UNjobs – human rights",
@@ -70,18 +70,18 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 11,
-   "note": "30 listed · 19 skipped (closed, no date, or outside the field)"
+   "found": 14,
+   "note": "30 listed · 16 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
-   "found": 7,
-   "note": "20 listed · 13 skipped (closed, no date, or outside the field)"
+   "found": 6,
+   "note": "20 listed · 14 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Opportunities for Africans",
-   "found": 14,
-   "note": "20 listed · 6 skipped (closed, no date, or outside the field)"
+   "found": 13,
+   "note": "20 listed · 7 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -176,7 +176,7 @@
   {
    "name": "ECFR events",
    "found": 0,
-   "note": "page read, but no items recognised"
+   "note": "10 listed · 10 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EUISS events",
@@ -270,8 +270,8 @@
   },
   {
    "name": "United Nations University events",
-   "found": 5,
-   "note": "7 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 4,
+   "note": "7 listed · 3 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "CODESRIA (African social science calls, institutes, grants)",
@@ -280,19 +280,19 @@
   },
   {
    "name": "EURAXESS – PhD social sciences",
-   "found": 2,
-   "note": "10 listed · 8 already found via another source"
+   "found": 0,
+   "note": "10 listed · 10 already found via another source"
   }
  ],
  "byRegion": {
-  "Americas": 254,
-  "South & Southeast Asia": 115,
-  "Sub-Saharan Africa": 139,
-  "Europe": 734,
-  "Middle East & North Africa": 92,
+  "Americas": 252,
+  "South & Southeast Asia": 113,
+  "Sub-Saharan Africa": 138,
   "Unassigned": 90,
+  "Europe": 735,
   "Online / global": 17,
-  "China & East Asia": 123,
+  "Middle East & North Africa": 90,
+  "China & East Asia": 129,
   "Russia & Central Asia": 2
  },
  "method": "keyword rules"
