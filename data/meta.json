@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-28T17:07:27Z",
- "summary": "36 added, 172 updated, 36 closed or delisted removed; 1566 open",
- "total": 1566,
+ "lastRefreshed": "2026-12-29T15:20:16Z",
+ "summary": "73 added, 164 updated, 36 closed or delisted removed; 1603 open",
+ "total": 1603,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -55,13 +55,13 @@
   },
   {
    "name": "UNjobs – human rights",
-   "found": 5,
-   "note": ""
+   "found": 18,
+   "note": "20 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "UNjobs – internships",
-   "found": 2,
-   "note": ""
+   "found": 17,
+   "note": "25 listed · 1 already found via another source · 7 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "ReliefWeb – political affairs, peace & governance jobs",
@@ -70,8 +70,8 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 14,
-   "note": "30 listed · 16 skipped (closed, no date, or outside the field)"
+   "found": 15,
+   "note": "30 listed · 15 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "page read, but no items recognised"
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -285,14 +285,14 @@
   }
  ],
  "byRegion": {
-  "Americas": 252,
-  "South & Southeast Asia": 113,
-  "Sub-Saharan Africa": 138,
-  "Unassigned": 90,
-  "Europe": 735,
+  "Americas": 251,
+  "South & Southeast Asia": 120,
+  "Sub-Saharan Africa": 139,
+  "Europe": 744,
+  "Unassigned": 93,
   "Online / global": 17,
-  "Middle East & North Africa": 90,
-  "China & East Asia": 129,
+  "Middle East & North Africa": 92,
+  "China & East Asia": 145,
   "Russia & Central Asia": 2
  },
  "method": "keyword rules"
