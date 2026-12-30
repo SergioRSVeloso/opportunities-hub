@@ -1,6 +1,6 @@
 {
- "lastRefreshed": "2026-12-29T15:20:16Z",
- "summary": "73 added, 164 updated, 36 closed or delisted removed; 1603 open",
+ "lastRefreshed": "2026-12-30T14:38:31Z",
+ "summary": "44 added, 176 updated, 44 closed or delisted removed; 1603 open",
  "total": 1603,
  "sources": [
   {
@@ -60,8 +60,8 @@
   },
   {
    "name": "UNjobs – internships",
-   "found": 17,
-   "note": "25 listed · 1 already found via another source · 7 skipped (closed, no date, or outside the field)"
+   "found": 18,
+   "note": "25 listed · 7 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "ReliefWeb – political affairs, peace & governance jobs",
@@ -80,8 +80,8 @@
   },
   {
    "name": "Opportunities for Africans",
-   "found": 13,
-   "note": "20 listed · 7 skipped (closed, no date, or outside the field)"
+   "found": 11,
+   "note": "20 listed · 9 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -160,13 +160,13 @@
   },
   {
    "name": "CIGI events (Canada)",
-   "found": 1,
-   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Chatham House events",
-   "found": 14,
-   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "IISS events",
@@ -176,7 +176,7 @@
   {
    "name": "ECFR events",
    "found": 0,
-   "note": "10 listed · 10 skipped (closed, no date, or outside the field)"
+   "note": "page read, but no items recognised"
   },
   {
    "name": "EUISS events",
@@ -285,14 +285,14 @@
   }
  ],
  "byRegion": {
-  "Americas": 251,
-  "South & Southeast Asia": 120,
-  "Sub-Saharan Africa": 139,
-  "Europe": 744,
-  "Unassigned": 93,
-  "Online / global": 17,
-  "Middle East & North Africa": 92,
-  "China & East Asia": 145,
+  "Americas": 252,
+  "South & Southeast Asia": 132,
+  "Sub-Saharan Africa": 133,
+  "Online / global": 16,
+  "Europe": 730,
+  "Unassigned": 94,
+  "Middle East & North Africa": 94,
+  "China & East Asia": 150,
   "Russia & Central Asia": 2
  },
  "method": "keyword rules"
