@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-30T14:38:31Z",
- "summary": "44 added, 176 updated, 44 closed or delisted removed; 1603 open",
- "total": 1603,
+ "lastRefreshed": "2026-12-31T14:49:45Z",
+ "summary": "27 added, 212 updated, 31 closed or delisted removed; 1599 open",
+ "total": 1599,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -70,8 +70,8 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 15,
-   "note": "30 listed · 15 skipped (closed, no date, or outside the field)"
+   "found": 18,
+   "note": "30 listed · 12 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
@@ -80,8 +80,8 @@
   },
   {
    "name": "Opportunities for Africans",
-   "found": 11,
-   "note": "20 listed · 9 skipped (closed, no date, or outside the field)"
+   "found": 12,
+   "note": "20 listed · 8 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -160,13 +160,13 @@
   },
   {
    "name": "CIGI events (Canada)",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 1,
+   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Chatham House events",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 14,
+   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "IISS events",
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "note": "page read, but no items recognised"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -285,15 +285,15 @@
   }
  ],
  "byRegion": {
-  "Americas": 252,
-  "South & Southeast Asia": 132,
-  "Sub-Saharan Africa": 133,
+  "Americas": 250,
+  "South & Southeast Asia": 135,
+  "Sub-Saharan Africa": 139,
   "Online / global": 16,
-  "Europe": 730,
-  "Unassigned": 94,
-  "Middle East & North Africa": 94,
-  "China & East Asia": 150,
-  "Russia & Central Asia": 2
+  "Europe": 726,
+  "Middle East & North Africa": 84,
+  "Unassigned": 95,
+  "China & East Asia": 151,
+  "Russia & Central Asia": 3
  },
  "method": "keyword rules"
 }
