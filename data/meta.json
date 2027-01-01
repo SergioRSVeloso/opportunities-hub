@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2026-12-31T14:49:45Z",
- "summary": "27 added, 212 updated, 31 closed or delisted removed; 1599 open",
- "total": 1599,
+ "lastRefreshed": "2027-01-01T15:15:40Z",
+ "summary": "26 added, 192 updated, 17 closed or delisted removed; 1608 open",
+ "total": 1608,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -55,8 +55,8 @@
   },
   {
    "name": "UNjobs – human rights",
-   "found": 18,
-   "note": "20 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 19,
+   "note": ""
   },
   {
    "name": "UNjobs – internships",
@@ -70,8 +70,8 @@
   },
   {
    "name": "Opportunity Desk (worldwide scholarships, fellowships, conferences)",
-   "found": 18,
-   "note": "30 listed · 12 skipped (closed, no date, or outside the field)"
+   "found": 20,
+   "note": "30 listed · 10 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Scholars4Dev (scholarships for international students)",
@@ -80,8 +80,8 @@
   },
   {
    "name": "Opportunities for Africans",
-   "found": 12,
-   "note": "20 listed · 8 skipped (closed, no date, or outside the field)"
+   "found": 13,
+   "note": "20 listed · 7 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EasyChair CFPs – international relations",
@@ -110,8 +110,8 @@
   },
   {
    "name": "H-Net H-Announce (CfPs, events, fellowships)",
-   "found": 10,
-   "note": ""
+   "found": 0,
+   "note": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Brookings events",
@@ -160,13 +160,13 @@
   },
   {
    "name": "CIGI events (Canada)",
-   "found": 1,
-   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Chatham House events",
-   "found": 14,
-   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
+   "found": 0,
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "IISS events",
@@ -176,7 +176,7 @@
   {
    "name": "ECFR events",
    "found": 0,
-   "note": "page read, but no items recognised"
+   "note": "11 listed · 11 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "EUISS events",
@@ -206,7 +206,7 @@
   {
    "name": "RSIS events (Singapore)",
    "found": 0,
-   "note": "page read, but no items recognised"
+   "note": "HTTP Error 403: Forbidden"
   },
   {
    "name": "ISEAS – Yusof Ishak Institute events",
@@ -285,14 +285,14 @@
   }
  ],
  "byRegion": {
-  "Americas": 250,
-  "South & Southeast Asia": 135,
-  "Sub-Saharan Africa": 139,
+  "Americas": 247,
+  "South & Southeast Asia": 136,
+  "Sub-Saharan Africa": 137,
   "Online / global": 16,
-  "Europe": 726,
-  "Middle East & North Africa": 84,
-  "Unassigned": 95,
+  "Unassigned": 101,
+  "Europe": 734,
   "China & East Asia": 151,
+  "Middle East & North Africa": 83,
   "Russia & Central Asia": 3
  },
  "method": "keyword rules"
