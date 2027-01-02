@@ -1,7 +1,7 @@
 {
- "lastRefreshed": "2027-01-01T15:15:40Z",
- "summary": "26 added, 192 updated, 17 closed or delisted removed; 1608 open",
- "total": 1608,
+ "lastRefreshed": "2027-01-02T13:58:24Z",
+ "summary": "9 added, 235 updated, 39 closed or delisted removed; 1578 open",
+ "total": 1578,
  "sources": [
   {
    "name": "jobs.ac.uk – Politics & Government",
@@ -25,33 +25,33 @@
   },
   {
    "name": "EURAXESS – political science",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 8,
+   "note": "10 listed · 2 already found via another source"
   },
   {
    "name": "EURAXESS – security & conflict",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 8,
+   "note": "10 listed · 2 already found via another source"
   },
   {
    "name": "EURAXESS – Middle East & Islamic studies",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 8,
+   "note": "10 listed · 2 already found via another source"
   },
   {
    "name": "EURAXESS – China & Asia",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 8,
+   "note": "10 listed · 2 already found via another source"
   },
   {
    "name": "EURAXESS – migration",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 8,
+   "note": "10 listed · 2 already found via another source"
   },
   {
    "name": "EURAXESS – MSCA doctoral networks (social sciences)",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 8,
+   "note": "10 listed · 2 already found via another source"
   },
   {
    "name": "UNjobs – human rights",
@@ -110,8 +110,8 @@
   },
   {
    "name": "H-Net H-Announce (CfPs, events, fellowships)",
-   "found": 0,
-   "note": "HTTP Error 429: Too Many Requests"
+   "found": 10,
+   "note": ""
   },
   {
    "name": "Brookings events",
@@ -160,13 +160,13 @@
   },
   {
    "name": "CIGI events (Canada)",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 1,
+   "note": "3 listed · 2 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "Chatham House events",
-   "found": 0,
-   "note": "HTTP Error 403: Forbidden"
+   "found": 14,
+   "note": "15 listed · 1 skipped (closed, no date, or outside the field)"
   },
   {
    "name": "IISS events",
@@ -280,19 +280,19 @@
   },
   {
    "name": "EURAXESS – PhD social sciences",
-   "found": 0,
-   "note": "10 listed · 10 already found via another source"
+   "found": 8,
+   "note": "10 listed · 2 already found via another source"
   }
  ],
  "byRegion": {
-  "Americas": 247,
-  "South & Southeast Asia": 136,
+  "Americas": 236,
+  "South & Southeast Asia": 138,
   "Sub-Saharan Africa": 137,
   "Online / global": 16,
-  "Unassigned": 101,
-  "Europe": 734,
-  "China & East Asia": 151,
-  "Middle East & North Africa": 83,
+  "Europe": 721,
+  "Unassigned": 96,
+  "Middle East & North Africa": 81,
+  "China & East Asia": 150,
   "Russia & Central Asia": 3
  },
  "method": "keyword rules"
